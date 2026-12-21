@@ -1,0 +1,45 @@
+IMAGES NEEDED  (put your photos in this folder with exactly these names)
+
+The site works without them: a name box shows in place of a product photo and a plain colour shows behind banners. Add photos any time.
+
+PAGE BANNERS / HOME SLIDER (jpg)
+  hero-1.jpg   Home slider photo 1
+  home-2.jpg   Home slider photo 2
+  home-3.jpg   Home slider photo 3
+  hero-2.jpg   About page banner
+  hero-3.jpg   Shop page banner
+  hero-4.jpg   Gallery page banner
+  hero-5.jpg   Contact page banner
+
+HOME CATEGORY TILES (jpg)
+  cat-audio.jpg
+  cat-smart.jpg
+  cat-power.jpg
+  cat-car.jpg
+
+ABOUT PAGE (jpg)
+  about-team.jpg
+
+PRODUCT PHOTOS (jpg, png or webp; up to 4 per product; 1 is the card photo, 2 to 4 are extra photos on the product page)
+  product1-1.jpg ... product1-4.jpg   MAXTOP Trimmer for Men Shaver & Nose Trimmer
+  product2-1.jpg ... product2-4.jpg   48 pcs Diecast Alloy Model Toy Cars Set
+  product3-1.jpg ... product3-4.jpg   MZ Portable Water Gun With Dual Battery
+  product4-1.jpg ... product4-4.jpg   Hitage Portable Power Bank
+  product5-1.jpg ... product5-4.jpg   Starlight 5-in-1 Car Charger with Perfume & Ambient Light
+  product6-1.jpg ... product6-4.jpg   Massager five head fascia gun
+  product7-1.jpg ... product7-4.jpg   Alloypods Wired Earphones
+  product8-1.jpg ... product8-4.jpg   MZ Retro Gramophone Blutooth Speaker
+  product9-1.jpg ... product9-4.jpg   Retro Phone Handset
+  product10-1.jpg ... product10-4.jpg   Wireless Handheld Vacuum Cleaner
+  product11-1.jpg ... product11-4.jpg   Maxtop three Gun Massager
+  product12-1.jpg ... product12-4.jpg   Solar Sensor Light
+  product13-1.jpg ... product13-4.jpg   Slim Electric Lighter
+  product14-1.jpg ... product14-4.jpg   Smart Scalp Massager-rechargeable Electric Head Massager
+  product15-1.jpg ... product15-4.jpg   Electric Shaver & Body Hair Trimmer For Face
+  product16-1.jpg ... product16-4.jpg   Cordless Mini Chainsaw Electric pruning & wood Cutting Saw
+  product17-1.jpg ... product17-4.jpg   Car Aroma Diffuser
+  product18-1.jpg ... product18-4.jpg   Wifi Bulb Holder Security camera
+  product19-1.jpg ... product19-4.jpg   Electric Spray Air Cushion Massage Comb
+  product20-1.jpg ... product20-4.jpg   4D Electric Neck Massager
+
+Tip: photo size 1968 x 2680 (portrait) fits the product boxes best.

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vizoracart</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<!-- WhatsApp number: 91 + your number, no spaces or +. Change data-whatsapp below on every page (it updates every WhatsApp button and the cart order message). -->
+<!-- PAGE BACKGROUND IMAGES (images folder): hero-1.jpg = Home (also home-2.jpg, home-3.jpg), hero-2.jpg = About, hero-3.jpg = Shop, hero-4.jpg = Gallery, hero-5.jpg = Contact -->
+<body data-whatsapp="919847545615" data-page="home">
+<header>
+  <a class="logo" href="index.html">vizoracart</a>
+  <nav aria-label="Main">
+    <a href="index.html" data-p="home">Home</a>
+    <a href="about.html" data-p="about">About</a>
+    <a href="shop.html" data-p="shop">Shop</a>
+    <a href="gallery.html" data-p="gallery">Gallery</a>
+    <a href="contact.html" data-p="contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="page on" id="home">
+  <div class="slider" id="slider" aria-label="Featured">
+    <div class="slide on" style="--i:url(../images/hero-1.jpg);--g:linear-gradient(135deg,#111827,#1f2d4a)"></div><div class="slide" style="--i:url(../images/home-2.jpg);--g:linear-gradient(135deg,#111827,#1f2d4a)"></div><div class="slide" style="--i:url(../images/home-3.jpg);--g:linear-gradient(135deg,#111827,#1f2d4a)"></div>
+    <div class="overlay">
+      <h1>Innovative Technology <span>for Contemporary Living.</span></h1>
+      <div><a class="btn" href="shop.html">Shop now</a><a class="btn ghost" href="about.html">About us</a></div>
+      <div class="stats"><div><strong>40+</strong><span>Brands</span></div><div><strong>12,000+</strong><span>Happy customers</span></div><div><strong>4.8/5</strong><span>Average rating</span></div></div>
+    </div>
+    <div class="dots" id="dots" style="display:none"></div>
+  </div>
+
+  <div class="sec"><h2>Shop by Category</h2>
+  <div class="cats">
+    <a href="gallery.html?cat=Audio" data-cat="Audio" aria-label="Audio" style="--i:url(../images/cat-audio.jpg)"></a>
+    <a href="gallery.html?cat=Smart%20Devices" data-cat="Smart Devices" aria-label="Smart Devices" style="--i:url(../images/cat-smart.jpg)"></a>
+    <a href="gallery.html?cat=Mobile%20%26%20Power" data-cat="Mobile &amp; Power" aria-label="Mobile and Power" style="--i:url(../images/cat-power.jpg)"></a>
+    <a href="gallery.html?cat=Car%20%26%20Travel" data-cat="Car &amp; Travel" aria-label="Car and Travel" style="--i:url(../images/cat-car.jpg)"></a>
+  </div></div>
+
+  <div class="sec"><h2>Trending Products</h2><div class="grid" id="trending"></div></div>
+  <div class="sec"><h2>Best Selling Products</h2><div class="grid" id="best"></div></div>
+  <div class="sec"><h2>New Arrivals</h2><div class="grid" id="fresh"></div></div>
+
+  <div class="sec"><h2>Special Offers</h2>
+    <div class="offer"><span>Festive sale: up to 30% off</span><span>Use code THARA10 for an extra 10%</span></div>
+    <div class="grid" id="offers"></div>
+    <p style="margin-top:20px"><a class="btn" href="gallery.html">View all products</a></p>
+  </div>
+
+  <div class="sec"><h2>Why Choose Us</h2>
+    <div class="why">
+      <div><b>Genuine products</b><span>Brand-new, sealed products with bill and warranty support.</span></div>
+      <div><b>Easy ordering</b><span>Add to cart and order in a few taps, or on WhatsApp.</span></div>
+      <div><b>Easy returns</b><span>Faulty or wrong item? Replacement within 7 days.</span></div>
+      <div><b>Friendly support</b><span>Message us on WhatsApp, Mon to Sat, 9am to 6pm.</span></div>
+    </div>
+  </div>
+
+  <div class="sec"><h2>Customer Reviews</h2>
+    <p class="sub">Rated 4.8 out of 5 by our customers</p>
+    <div class="reviews"><blockquote><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>The Three gun massager lives up to the hype. arrived in Three days, and the wrapping was perfect.</p><div class="who"><span class="av">A</span><div><strong>Ameen</strong><small>Malappuram · Verified buyer</small></div></div></blockquote><blockquote><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>Good quality at a fair price. The power bank charges fast and feels solid.</p><div class="who"><span class="av">R</span><div><strong>Rahul</strong><small>Kochi · Verified buyer</small></div></div></blockquote><blockquote><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>Neat packaging and the team replied on WhatsApp the same day. I will order again.</p><div class="who"><span class="av">M</span><div><strong>Meera</strong><small>palakkad · Verified buyer</small></div></div></blockquote></div>
+  </div>
+
+  <div class="sec"><h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details><summary>How do I place an order?</summary><p>Add products to your cart, then tap "Order on WhatsApp". Your order list is sent to us as a message and we confirm it with you.</p></details>
+      <details><summary>Can I return a product?</summary><p>Yes. You can return a product within 7 days if you are not happy with it.</p></details>
+      <details><summary>Do you have any offers?</summary><p>Yes. Check the Special Offers section, and use code THARA10 for 10% off your first order.</p></details>
+      <details><summary>How can I contact you?</summary><p>Message us on WhatsApp or use the Contact page. We reply Monday to Saturday, 9am to 6pm.</p></details>
+    </div>
+  </div>
+
+  <div class="news">
+    <div><h2 style="margin:0 0 6px">Get 10% off your first order</h2><p>Join our list for new arrivals and offers. No spam, unsubscribe any time.</p></div>
+    <form id="nform"><input type="email" placeholder="Your email" aria-label="Email" required><button class="btn" type="submit">Subscribe</button></form>
+    <p class="ok" id="nmsg" role="status"></p>
+  </div>
+</section>
+</main>
+
+<div class="cmpbar" id="cmp" hidden></div>
+<footer>
+  <div class="ft">
+    <div>
+      <strong class="fb">vizoracart</strong>
+      <p>Genuine gadgets and electronics, delivered to your door.</p>
+      <div class="social">
+        <a href="https://wa.me/919847545615" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8c.1.2 2 3.2 5 4.4 2 .8 2.3.6 2.7.6a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.5-.3z"/></svg></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Customer care</h4>
+      <a href="contact.html">Contact us</a>
+      <a href="https://wa.me/919847545615" target="_blank" rel="noopener">Order on WhatsApp</a>
+      <span>7-day returns</span>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <span>cherppulassery, Kerala</span>
+      <span>vizoracart@gmail.com</span>
+      <span>+91 98475 45615</span>
+      <span>Mon to Sat, 9am to 6pm</span>
+    </div>
+  </div>
+  <div class="copy">© 2026 vizoracart. All rights reserved.</div>
+</footer>
+<a class="wa" href="https://wa.me/919847545615" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8c.1.2 2 3.2 5 4.4 2 .8 2.3.6 2.7.6a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.5-.3z"/></svg></a>
+
+<!-- Shown on every product page (the 3 bullet points). Edit freely. -->
+
+<script src="js/products.js"></script>
+<script src="js/script.js"></script>
+<script>
+/* Home hero: the 3 photos change by themselves every 5.5 seconds */
+(function(){
+  var sl=document.getElementById('slider'); if(!sl) return;
+  var slides=sl.querySelectorAll('.slide');
+  if(slides.length<2) return;
+  var gap=5500, n=0;
+  function show(i){
+    n=i;
+    for(var k=0;k<slides.length;k++){slides[k].classList.toggle('on',k===n);}
+  }
+  show(0);
+  setInterval(function(){show((n+1)%slides.length);},gap);
+})();
+</script>
+</body>
+</html>
